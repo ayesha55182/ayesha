@@ -1,0 +1,64 @@
+<!DockTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+      <meta name="view port"content="width=device-width,initial-scale=1.0">
+      <title>my first web</title>
+      <link rel="stylesheet" href="style.css">
+      </head>
+      <body>
+      <header>
+         <h1> Ayesha Shaikh</h1>
+        <p>software developer</p>
+        </header>
+        <nav>
+            
+          <a href="#about">about</a>
+          <a href="#projects">project</a>
+          <a href="#contact">contact</a>
+          <a href="#qualification">qualification</a>
+        </nav>
+        <section id="about">
+                <h2> about me </h2>
+                <p> hello! i am ayesha shaikh 55
+                    i am pursuing b.tech cse in nkocet</p>
+        </section>
+   
+        <section id="projects">
+            <h3> project</h3>
+            <p> hello! i am ayesha shaikh 55
+                i am pursuing b. tech cse in nkocet
+            </p>
+        </section>
+        <section id="contact">
+            <h4> contact</h4>
+            <p>4576588979</p>
+
+        </section>
+    </nav>
+    <section id="qualification">
+        <h5>qualification</h5>
+        
+    
+   
+    <table border="1">
+    <tr>
+        <th>sr</th> 
+        <th>degree</th>
+        <th>grade</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>b tech</td>
+        <td>A<sup>+</sup></td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>m.e</td>
+        <td>A</td>
+    </tr>
+        </table>   
+    </section>
+        </body>
+        </html>
+    

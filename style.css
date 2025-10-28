@@ -1,0 +1,34 @@
+body{
+    font-family: san-serif;
+    margin:0;
+    padding:0;
+    line-height:1.6;
+    background-color:#f9f9f9;
+    color:#7a1d1d;
+}
+header{
+    background:#a75555;
+    color:white;
+    text-align:center;
+    padding:2 rem 0;
+}
+nav{
+    background:#531b1b;
+    padding:0.5rem;
+    text-align: center;
+}
+nav a {
+    color:white;
+    margin:0.15px;
+    text-decoration:none;
+}
+nav a{
+    text-decoration:underline;
+}
+table{
+    border-collapse: collapse;
+    text-align: center;
+    width: 50%;
+    margin: 10px auto;
+}
+    
